@@ -6,3 +6,7 @@ coverage/
 .env
 .env.*
 .claude/settings.local.json
+
+# 로컬 전용 (Claude 협업 규칙, 프롬프트 템플릿)
+CLAUDE.md
+PROMPTS.md
