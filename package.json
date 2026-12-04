@@ -1,0 +1,25 @@
+{
+  "name": "mini-ssr",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js + Vanilla JS로 SSR을 단계별로 직접 구현하는 학습 프로젝트",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch src/server/index.js",
+    "start": "node src/server/index.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
+  }
+}
