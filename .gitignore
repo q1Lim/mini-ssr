@@ -10,3 +10,6 @@ coverage/
 # 로컬 전용 (Claude 협업 규칙, 프롬프트 템플릿)
 CLAUDE.md
 PROMPTS.md
+
+# 직접 다시 작성하기 전까지 제외 (다 쓰면 이 줄 삭제)
+README.md
