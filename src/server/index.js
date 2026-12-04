@@ -4,4 +4,3 @@
 console.log(`[mini-ssr] server process started at ${new Date().toLocaleTimeString()}`);
 
 // TODO(Stage 1): node:http로 서버를 만들고 3000번 포트에서 HTML 문자열을 응답한다.
-console.log("TODO작성해보자;");
